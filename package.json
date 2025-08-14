@@ -1,6 +1,6 @@
 {
   "name": "react-native-public-ip-plus",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Get public IP address in React Native (and Web/Node) with resilient fallbacks",
   "main": "dist/index.cjs",
   "scripts": {
