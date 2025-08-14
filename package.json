@@ -1,0 +1,48 @@
+{
+  "name": "react-native-public-ip-plus",
+  "version": "0.1.0",
+  "description": "Get public IP address in React Native (and Web/Node) with resilient fallbacks",
+  "main": "dist/index.cjs",
+  "scripts": {
+    "test": "node -e \"console.log('no tests')\"",
+    "build": "tsup src/index.ts --dts --format esm,cjs --clean",
+    "dev": "tsup src/index.ts --dts --format esm,cjs --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ip",
+    "ipv4",
+    "address",
+    "public",
+    "react-native",
+    "fallback"
+  ],
+  "author": "onurtiris",
+  "license": "MIT",
+  "type": "module",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/onurtiris/react-native-public-ip-plus.git"
+  },
+  "bugs": {
+    "url": "https://github.com/onurtiris/react-native-public-ip-plus/issues"
+  },
+  "homepage": "https://github.com/onurtiris/react-native-public-ip-plus#readme",
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}
