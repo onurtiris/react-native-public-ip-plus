@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tgz
+.npmrc
+.DS_Store
+coverage/
+.env*
+npm-debug.log*
+package-lock.json
+
